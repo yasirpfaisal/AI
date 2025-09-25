@@ -1,36 +1,41 @@
-**🧠 QA RAG Assistant**
-📌 Overview
+# 🧠 QA RAG Assistant  
+![Python](https://img.shields.io/badge/python-3.10-blue.svg) ![LangChain](https://img.shields.io/badge/LangChain-Framework-orange.svg) ![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow.svg)  
 
-This project implements a Question-Answering (QA) system powered by Retrieval-Augmented Generation (RAG). The assistant retrieves relevant documents and uses a Large Language Model (LLM) to generate accurate, context-aware responses.
+> A **Retrieval-Augmented Generation (RAG) assistant** that retrieves knowledge and generates accurate, context-aware answers using **LangChain + LLMs**.  
 
-⚙️ Key Features
+---
 
-RAG Pipeline: Combines document retrieval with generative AI for grounded answers
+## 📌 Overview  
+This project implements a **Question-Answering (QA) system** powered by **RAG (Retrieval-Augmented Generation)**.  
+The assistant combines **document retrieval** with a **Large Language Model (LLM)** to produce grounded, reliable responses.  
 
-LangChain Integration: Orchestrates retrieval, prompt handling, and LLM responses
+---
 
-Vector Database: Embedding-based search for relevant context
+## ⚙️ Key Features  
+- 🔎 **RAG Pipeline**: Combines retrieval with generative AI  
+- 🔗 **LangChain Integration**: Orchestrates prompts, retrieval, and response generation  
+- 📂 **Custom Knowledge Base**: Upload and query your own documents  
+- 📈 **Evaluation**: Reduces hallucinations and ensures factual responses  
 
-Custom Knowledge Base: Upload and query your own documents
+---
 
-Evaluation: Ensures factuality and reduces hallucinations in responses
+## 🏗️ Architecture  
+1. **Document Preprocessing** → Splits text into chunks and embeds into vector space  
+2. **Retriever** → Finds top-k relevant chunks using vector search  
+3. **LLM Generator** → Produces context-grounded answers  
+4. **QA Assistant** → Delivers concise, accurate responses  
 
-🏗️ Architecture
+---
 
-Document Preprocessing: Splits and embeds documents into vector space
+## 🚀 Getting Started  
 
-Retriever: Finds top-k relevant chunks from the knowledge base
+```bash
+# Clone repository
+git clone https://github.com/yourusername/qa-rag-assistant.git
+cd qa-rag-assistant
 
-LLM Generator: Produces answers using retrieved context
+# Install dependencies
+pip install -r requirements.txt
 
-QA Assistant: Provides concise, context-grounded responses
-
-
-
-🔮 Future Improvements
-
-Add support for multiple vector stores (e.g., FAISS, Pinecone, Weaviate)
-
-Enhance evaluation with retrieval metrics (precision/recall@k)
-
-Build a simple web UI for interactive querying
+# Run the app
+python app.py
