@@ -25,17 +25,3 @@ The assistant combines **document retrieval** with a **Large Language Model (LLM
 3. **LLM Generator** → Produces context-grounded answers  
 4. **QA Assistant** → Delivers concise, accurate responses  
 
----
-
-## 🚀 Getting Started  
-
-```bash
-# Clone repository
-git clone https://github.com/yourusername/qa-rag-assistant.git
-cd qa-rag-assistant
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the app
-python app.py
